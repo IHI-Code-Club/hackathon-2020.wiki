@@ -10,6 +10,8 @@
 
 **I don't have a team.**
 
+**What do I do if a have a technical issue?**
+
 **What is health informatics?**
 
 **Can I join the UCL Code Clubs?**
