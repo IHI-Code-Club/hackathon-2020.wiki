@@ -8,9 +8,11 @@
 
 **What do I need for the hackathon?**
 
-**I don't have a team.**
+**I don't have a team.**  
 
-**What do I do if a have a technical issue?**
+**What do I do if I have a technical issue?**
+
+**Can I invite someone to this Hackathon?**
 
 **What is health informatics?**
 
