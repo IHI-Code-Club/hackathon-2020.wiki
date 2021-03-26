@@ -1,6 +1,9 @@
 Welcome to the IHI Code Club Hackathon-2020+1 wiki!
 
+Introduction to the Hackathon slides here.
+
 Event details
+
 Event | Purpose | Date | Time
 -|-|-|-
 Pre-Hackathon event | <ul><li>introduce the hackathon</li><li>finalise teams and team-building</li><li>Q&A </li></ul> | 18 June 2021 | 17.00 - 19.00
@@ -9,7 +12,11 @@ Hackathon Day 2 | <ul><li>Hackathon ends</li><li>teams present their hacks</li><
 
 
 Pre-Event Preparatory Tasks for Participants
-Please read through this overview and add your project ideas to the Google Sheets / Form in preparation for the pre-Hackathon event (18 June, 17.00 - 19.00)
+1) Please read through this overview and add your project ideas to the Google Form in preparation for the pre-Hackathon event (18 June, 17.00 - 19.00)
+2) One week before the hackathon, we'll send out the list of project ideas for you to start forming teams (and preparing data/tools/tasks)
+3) At the Pre-Hackathon event, we will finalise teams - you can look for any team members you need, choose which group you want to join, create new teams based on existing or new ideas
 
+Challenges can be found in the Challenges tab
+Please read through the Wiki pages
 
 We are using the Discussions tab here on GitHub for any discussions.
