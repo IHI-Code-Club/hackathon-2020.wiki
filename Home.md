@@ -10,3 +10,6 @@ Hackathon Day 2 | <ul><li>Hackathon ends</li><li>teams present their hacks</li><
 
 Pre-Event Preparatory Tasks for Participants
 Please read through this overview and add your project ideas to the Google Sheets / Form in preparation for the pre-Hackathon event (18 June, 17.00 - 19.00)
+
+
+We are using the Discussions tab here on GitHub for any discussions.
