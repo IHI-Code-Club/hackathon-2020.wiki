@@ -25,7 +25,7 @@ most likely Zoom or MS Teams. Web browsers versions or apps can be used to acces
 **I don't have a team.**     
 that's fine! You don't need to have a team to sign-up. We will sort everyone into teams. If you want to sign-up with a team, please specify your team name in the Google Form when you sign up. If you sign-up up after teams have been formed, we will find you a team at the Pre-Hackathon event.    
 
-**Can I make a team with my friends / colleagues?      
+**Can I make a team with my friends / colleagues?**          
 yes, but you must have at least 1 member who is a UCL academic. We encourage you to create some diverse and inclusive teams, e.g. members with different skills, backgrounds, experiences, to maximise peer-learning.   
 
 **Can I invite someone to this Hackathon?**   
@@ -41,10 +41,10 @@ you will have to decide this within your team.
 health informatics is a branch of science that applies computational techniques to medical and health data to tack problems.   
 
 **What is the IHI Code Club?**     
-find out about us on [our website](https://ihi-code-club.github.io/handbook/)
+find out about us on [our website](https://ihi-code-club.github.io/handbook/).
 
 **Can I join the UCL Code Clubs?**   
-if you are affiliated with UCL, then yes. Please see[our website](https://ihi-code-club.github.io/handbook/) more details 
+if you are affiliated with UCL, then yes. Please see [our website](https://ihi-code-club.github.io/handbook/) more details. 
 
 **What do I do if I have a technical issue?**   
 if your team can't help you, or if you can't find a solution online, please try to contact one of the organisers if you can. If you have an internet issue, then we suggest you to try to contact your team or wait till the problem stops. We won't penalise you if this happens.   
