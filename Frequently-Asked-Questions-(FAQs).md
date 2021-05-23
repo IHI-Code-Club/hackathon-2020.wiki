@@ -8,7 +8,7 @@ anyone interested in health research or coding. You might be a UCL academic, or 
 You must be over 18 and willing to follow [The 8 Rules of Code Club ](https://ihi-code-club.github.io/handbook/content/rules.html)  
 
 **But I've never done a hackathon before!**     
-that's fine! Most of our members haven't. We're a beginner-friendly event :)
+that's fine! Most of our members haven't. We're a beginner-friendly event 😄 
 
 **Do I need to stay for the whole event?**   
 ideally, yes. The pre-event will be important to attend, to get an introduction to the Hackathon and to meet your team. If you need to dip in and out of the main event during the remaining 2 days, that's fine. Just let us and your team know, so that the workload can be shared equally between your team and to make sure at least one member is able to present on the final day.
@@ -50,4 +50,4 @@ if you are affiliated with UCL, then yes. Please see [our website](https://ihi-c
 if your team can't help you, or if you can't find a solution online, please try to contact one of the organisers if you can. If you have an internet issue, then we suggest you to try to contact your team or wait till the problem stops. We won't penalise you if this happens.   
 
 **Who can I contact for any other questions / help?**   
-contact the Hackathon organisers at ihicodeclub@ucl.ac.uk - we'll make ourselves known and will be around during the event :)
+contact the Hackathon organisers at ihicodeclub@ucl.ac.uk - we'll make ourselves known and will be around during the event 😀 
