@@ -1,11 +1,11 @@
 **What is a hackathon?**    
-an event where a group of people join together to create and design something in a short burst of time.    
+an event where a group of people join together to design and create something in a short burst of time.    
 
 **Who is the target audience?**   
 anyone interested in health research or coding. You might be a UCL academic, or anyone in the general public who is interested in these topics and in working with others.    
 
 **Am I allowed to join?**   
-You must be over 18   
+You must be over 18 and willing to follow [The 8 Rules of Code Club ](https://ihi-code-club.github.io/handbook/content/rules.html)  
 
 **But I've never done a hackathon before!**     
 that's fine! Most of our members haven't. We're a beginner-friendly event :)
