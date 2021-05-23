@@ -28,7 +28,14 @@ May be in any format
 
 Each project must fit into one of the three categories above. Each team will present their project outputs at the end of the Hackathon. Presentations may be in any format, e.g. talk us through your code, show us how your app works, present a poster. Each team's project will be judged based on their overall project idea, output, and presentation.   
 
-examples: see clear project ideas in the template folder.   
+examples: see clear project ideas in the template folder.  
+
+Submitted projects may be evaluated based on:    
+* Relevance
+* Feasibility
+* Potential impact
+* Public reception    
+
 
 #### 🏆 Prizes are available* for:
 * best idea (individual)
