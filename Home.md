@@ -12,9 +12,9 @@ Hackathon Day 2 | <ul><li>Hackathon ends</li><li>teams present their hacks</li><
 
 
 Pre-Event Preparatory Tasks for Participants
-1) Please read through this overview and add your project ideas to the Google Form in preparation for the pre-Hackathon event (18 June, 17.00 - 19.00)
-2) One week before the hackathon, we'll send out the list of project ideas for you to start forming teams (and preparing data/tools/tasks)
-3) At the Pre-Hackathon event, we will finalise teams - you can look for any team members you need, choose which group you want to join, create new teams based on existing or new ideas
+1) Please read through this overview and add your project ideas (optional) to the Google Form in preparation for the pre-Hackathon event (25 June, 17.00 - 19.00)
+2) Before the Hackathon, we'll send out the list of teams and project ideas for you to start forming teams (and preparing data/tools/tasks)
+3) At the Pre-Hackathon event, we will finalise teams and projects - you can look for any team members you need, choose which group you want to join, create new teams based on existing or new ideas. Get to know your team here and allocate roles.
 
 Challenges can be found in the Challenges tab
 Please read through the Wiki pages
