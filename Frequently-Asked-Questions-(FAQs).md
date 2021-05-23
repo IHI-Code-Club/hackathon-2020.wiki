@@ -11,7 +11,7 @@ You must be over 18 and willing to follow [The 8 Rules of Code Club ](https://ih
 that's fine! Most of our members haven't. We're a beginner-friendly event :)
 
 **Do I need to stay for the whole event?**   
-ideally, yes. The pre-event will be important to attend, to get an introduction to the Hackathon and to meet your team. If you need to dip in and out of the main event during the remaining 2 days, that's fine. Just let us and your team know, so that the workload can be shared equal between your team and to make sure at least one member is able to present on the final day.
+ideally, yes. The pre-event will be important to attend, to get an introduction to the Hackathon and to meet your team. If you need to dip in and out of the main event during the remaining 2 days, that's fine. Just let us and your team know, so that the workload can be shared equally between your team and to make sure at least one member is able to present on the final day.
 
 **What do I need for the hackathon?**     
 an internet connection and a device to access the online event and work on your project.
@@ -38,7 +38,7 @@ we roughly have space for 100 participants, this may vary.
 you will have to decide this within your team.   
 
 **What is health informatics?**   
-health informatics is a branch of science that applies computational techniques to medical and health data to tack problems.   
+health informatics is a branch of science that applies computational techniques to medical and health data to tackle problems.   
 
 **What is the IHI Code Club?**     
 find out about us on [our website](https://ihi-code-club.github.io/handbook/).
@@ -50,4 +50,4 @@ if you are affiliated with UCL, then yes. Please see [our website](https://ihi-c
 if your team can't help you, or if you can't find a solution online, please try to contact one of the organisers if you can. If you have an internet issue, then we suggest you to try to contact your team or wait till the problem stops. We won't penalise you if this happens.   
 
 **Who can I contact for any other questions / help?**   
-contact the Hackathon organisers at ihicodeclub@ucl.ac.uk - we'll make ourselves known and be around during the event :)
+contact the Hackathon organisers at ihicodeclub@ucl.ac.uk - we'll make ourselves known and will be around during the event :)
