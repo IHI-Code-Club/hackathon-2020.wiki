@@ -1,4 +1,4 @@
-**What is a hackathon?**    
+**What is a Hackathon?**    
 an event where a group of people join together to design and create something in a short burst of time.    
 
 **Who is the target audience?**   
@@ -7,20 +7,20 @@ anyone interested in health research or coding. You might be a UCL academic, or 
 **Am I allowed to join?**   
 You must be over 18 and willing to follow [The 8 Rules of Code Club ](https://ihi-code-club.github.io/handbook/content/rules.html)  
 
-**But I've never done a hackathon before!**     
+**But I've never done a Hackathon before!**     
 that's fine! Most of our members haven't. We're a beginner-friendly event 😄 
 
 **Okay, but I can't even code!**   
-not a problem! Even if you don't have any coding experience, you can still contribute by submitting ideas, writing a story, creating a poster, managing the project, and so on. In fact, this will be an excellent opportunity to work with and learn from professionas with coding expertise!
+not a problem! Even if you don't have any coding experience, you can still contribute by submitting ideas, writing a story, creating a poster, managing the project, and so on. In fact, this will be an excellent opportunity to work with and learn from professionals with coding expertise!
 
 **Do I need to stay for the whole event?**   
 ideally, yes. The pre-event will be important to attend, to get an introduction to the Hackathon and to meet your team. If you need to dip in and out of the main event during the remaining 2 days, that's fine. Just let us and your team know, so that the workload can be shared equally between your team and to make sure at least one member is able to present on the final day.
 
-**What do I need for the hackathon?**     
+**What do I need for the Hackathon?**     
 an internet connection and a device to access the online event and work on your project.
 
-**What technology platform will we use to access the hackathon?**     
-most likely Zoom or MS Teams. Web browsers versions or apps can be used to access the event meetings.
+**What technology platform will we use to access the Hackathon?**     
+most likely Zoom or MS Teams. Web browser versions or apps can be used to access the event meetings.
 
 **What is the required team size?**      
 3-5 people
