@@ -10,6 +10,9 @@ You must be over 18 and willing to follow [The 8 Rules of Code Club ](https://ih
 **But I've never done a hackathon before!**     
 that's fine! Most of our members haven't. We're a beginner-friendly event 😄 
 
+**Okay, but I can't even code!**
+not a problem! Even if you don't have any coding experience, you can still contribute by submitting ideas, writing a story, creating a poster, managing the project, and so on. In fact, this will be an excellent opportunity to work with and learn from professionas with coding expertise!
+
 **Do I need to stay for the whole event?**   
 ideally, yes. The pre-event will be important to attend, to get an introduction to the Hackathon and to meet your team. If you need to dip in and out of the main event during the remaining 2 days, that's fine. Just let us and your team know, so that the workload can be shared equally between your team and to make sure at least one member is able to present on the final day.
 
