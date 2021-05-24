@@ -1,5 +1,7 @@
 # Welcome to the IHI Code Club Hackathon 2020+1 wiki!
 
+## :exclamation: _We are constantly updating this wiki_
+
 ## Introduction
 
 The IHI Code Club Hackathon 2020+1 is a full-day **collaborative** hacking sprint to solve real-world issues in health data science.
