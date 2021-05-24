@@ -1,6 +1,6 @@
 # Welcome to the IHI Code Club Hackathon 2020+1 wiki!
 
-## :exclamation: _We are constantly updating this wiki_
+### :exclamation: _We are constantly updating this wiki_
 
 ## Introduction
 
