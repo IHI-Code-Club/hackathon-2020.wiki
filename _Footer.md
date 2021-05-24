@@ -1,0 +1,1 @@
+![IHI Code Club Logo](https://ihi-code-club.github.io/handbook/_static/CodeClub_ver2_darkblue.png)
