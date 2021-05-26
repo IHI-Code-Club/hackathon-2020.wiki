@@ -18,7 +18,7 @@ Event | Agenda | Date | Time
 -|-|-|-
 Pre-Hackathon | <ul><li>Introduction</li><li>Finalise teams and project ideas</li><li>Team building</li><li>Q&A</li></ul> | 25 June 2021 | 17.00 - 19.00
 Hackathon Day 1 | <ul><li>Teams work on their hack projects</li><li>Break</li><li>Teams continue hacking</li></ul> | 26 June 2021 | 09.00 - 17.00
-Hackathon Day 2 | <ul><li>Team continue hacking and Hackathon ends</li><li>Teams present their hacks</li><li>break</li><li>Winners announced & closing remarks </li></ul> | 27 June 2021 | <ul><li>09.00 - 15.00</li><li>15.10</li><li>16.10</li><li>16.30 - 17.00 </li></ul>
+Hackathon Day 2 | <ul><li>Team continue hacking and Hackathon ends</li><li>Teams present their hacks</li><li>Break</li><li>Winners announced & closing remarks </li></ul> | 27 June 2021 | <ul><li>09.00 - 15.00</li><li>15.10</li><li>16.10</li><li>16.30 - 17.00 </li></ul>
 
 
 ### Pre-Event Preparatory Tasks for Participants
