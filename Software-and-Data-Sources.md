@@ -30,6 +30,7 @@ Examples of public and open data sources that may be used during the Hackathon:
 * https://figshare.com/
 * https://datadryad.org/
 * https://www.kaggle.com/datasets
+* https://data.mendeley.com/
 
 [Google Trends](https://googletrends.github.io/data/) (data suggested by S.M.).   
 [ImageNet](http://www.image-net.org/)  
