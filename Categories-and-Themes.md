@@ -42,11 +42,7 @@ Submitted projects may be evaluated by the Hackathon judges based on:
 * AND a score from each of the other teams in the Hackathon
 
 
-#### 🏆 Prizes are available* for:
-* best idea (individual)
-* best presentation
-* most innovative
-* people's choice  
-  
-but we put collaboration before competition. _Everyone_ is a winner!    
-_* categories may vary, to be revealed soon!_
+#### 🏆 Prizes
+Prizes are available for the best project or projects
+
+but we put collaboration before competition. _Everyone_ is a winner!
