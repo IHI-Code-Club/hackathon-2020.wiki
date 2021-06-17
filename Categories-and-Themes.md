@@ -34,11 +34,12 @@ Each project must fit into one of the three categories above. Each team will pre
 
 examples: see clear project ideas in the template folder.  
 
-Submitted projects may be evaluated based on:    
-* Relevance
-* Feasibility
-* Potential impact
-* Public reception    
+Submitted projects may be evaluated by the Hackathon judges based on:       
+* Relevance / Potential impact
+* Novelty / Creativity 
+* Presentation / Aesthetics
+* Readability / Reproducibility 
+* AND a score from each of the other teams in the Hackathon
 
 
 #### 🏆 Prizes are available* for:
