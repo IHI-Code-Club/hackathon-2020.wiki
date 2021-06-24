@@ -31,5 +31,6 @@ We accept outputs in _any_ presentable format as long as it belongs to one of th
 * Web application
 * Short video
 
-Please note that each team needs to present their output during the project showcase on the 27th of June
+Please note that each team needs to present their output during the project showcase on the 27th of June, 15:00 - 16:00 BST.   
+If you are comfortable using GitHub, please also submit your output onto our repo by forking, creating a folder with your output, and creating a pull request.
 
